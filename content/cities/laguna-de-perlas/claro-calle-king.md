@@ -1,5 +1,5 @@
 ---
 title: "Claro"
-url: /pearl-city/claro/
+url: /laguna-de-perlas/claro-calle-king/
 shop: teléfono móvil
 ---

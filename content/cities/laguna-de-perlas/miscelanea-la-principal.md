@@ -1,5 +1,5 @@
 ---
 title: "Miscelánea La Principal"
-url: /pearl-city/miscelanea-la-principal/
+url: /laguna-de-perlas/miscelanea-la-principal/
 shop: comodidad
 ---

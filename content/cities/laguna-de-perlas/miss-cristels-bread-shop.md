@@ -1,5 +1,5 @@
 ---
 title: "Miss Cristel's Bread Shop"
-url: /pearl-city/miss-cristels-bread-shop/
+url: /laguna-de-perlas/miss-cristels-bread-shop/
 shop: panadería
 ---

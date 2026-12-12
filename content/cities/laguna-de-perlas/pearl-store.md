@@ -1,5 +1,5 @@
 ---
 title: "Pearl Store"
-url: /pearl-city/pearl-store/
+url: /laguna-de-perlas/pearl-store/
 shop: comodidad
 ---
